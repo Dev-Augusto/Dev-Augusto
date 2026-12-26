@@ -1,7 +1,7 @@
 # Hi 👋, I'm Augusto Tomás
 
 🎓 **Computer Science Undergraduate Student**  
-🚀 **BackEnd Web Developer**
+🚀 **IT Project Manager & Software Developer**
 
 ---
 
